@@ -6,28 +6,29 @@
 ## General Permissions [(TOP)](https://github.com/G4meMas0n/Services/wiki/Permissions)
 
 ```
-services.use
+services.manage
 ```
 
 * **Description:** Allows to access the main `/services` command.
 
-***
-
 ```
-services.reload
+services.manage.reload
 ```
 
 * **Description:** Allows to access the `/services reload` command.
-* **Childrens:** `services.use`
-
-***
 
 ```
-services.version
+services.manage.version
 ```
 
 * **Description:** Allows to access the `/services version` command
-* **Childrens:** `services.use`
+
+```
+services.manage.*
+```
+
+* **Description:** Allows to access all managing commands of this plugin.
+* **Childrens:** `services.manage`, `services.manage.reload`, `services.manage.version`
 <br/>
 
 ## Service Permissions [(TOP)](https://github.com/G4meMas0n/Services/wiki/Permissions)
@@ -38,6 +39,33 @@ services.service
 
 * **Description:** Allows to access and use services.
 * **Note:** Players with this permission can use service mode when they holds a specified service item.
+
+***
+
+```
+services.bypass.grace
+```
+
+* **Description:** Allows to bypass the service grace timer.
+
+```
+services.bypass.restriction
+```
+
+* **Description:** Allows to bypass the service damage restrictions.
+
+```
+services.bypass.warmup
+```
+
+* **Description:** Allows to bypass the service warmup timer.
+
+```
+services.bypass.*
+```
+
+* **Description:** Allows to bypass all the service restrictions and timers.
+* **Children:** `services.bypass.grace`, `services.bypass.restriction`, `services.bypass.warmup`
 
 ***
 
