@@ -13,12 +13,60 @@ The configuration options of Services are stored in the _**config.yml**_ file an
 #      Services - Plugin Configuration File      #
 ##################################################
 
+# Sets various damage options for players in service:
+damage:
+
+  # Sets the damage causes which will not blocked within service: (Type: String Array, Default: ["CUSTOM", "SUICIDE", "VOID"])
+  # Note: To disable the damage cause blacklist set the value to: 'blacklist: []'
+  # Note: Each entry must be equals to the name of an existing damage cause.
+  # See: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+  blacklist:
+    - "CUSTOM"
+    - "SUICIDE"
+    - "VOID"
+
+  # Sets the maximum damage which will blocked within service: (Type: Integer, Default: 0)
+  # Note: To disable the damage maximum set the value to: 'maximum: 0'
+  # Note: The value must be positive. If it is not positive, the default value will be used.
+  maximum: 0
+
 # Sets whether the plugin should log debug information's to the console: (Type: Boolean, Default: false)
 debug: false
 
+# Sets various feature options for players in service:
+feature:
+
+  # Sets the service-items that can not be dropped by service players: (Type: String Array, Default: [])
+  # Note: To disable this disabled-drops feature set the value to: 'disabled-drops: []'
+  # Note: Each entry must be equal to the name-spaced key of a registered service material.
+  disabled-drops: []
+
+  # Sets the potion effects that can not be applied to service players: (Type: String Array, Default: [])
+  # Note: To disable this disabled-effects feature set the value to: 'disabled-effects: []'
+  # Note: Each entry must be equal to the name of an existing potion effect type.
+  # See: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+  disabled-effects: []
+
+  # Sets whether players in service has unlimited buckets: (Type: Boolean, Default: false)
+  # Note: If enabled, players in service can place unlimited fluids of their buckets, as they get not emptied.
+  # Note: Only functional if the used filled bucket is registered as service item.
+  unlimited-buckets: false
+
+  # Sets whether players in service has unlimited durability: (Type: Boolean, Default: false)
+  # Note: If enabled, players in service can use their tools unlimited, as they get not damaged.
+  # Note: Only functional if the used tool is registered as service item.
+  unlimited-durability: false
+
 # Sets the locale of the plugin: (Type: String, Default: "en")
-# Note: Locale names are of the form: "<language>[_<country>[_<variant>]]"
+# Note: Locale names are of the form: "<language>[_<country>]"
 locale: "en"
+
+# Sets various options for service notifications:
+notify:
+
+  # Sets whether service notifications should be sent via the action bar: (Type: Boolean, Default: true)
+  # Note: When disabled, service notifications will be sent as chat message.
+  action-bar: true
 
 # Sets various period options to regulate timings between service enabling and disabling:
 period:
@@ -58,8 +106,9 @@ service:
     - "NETHER"
     - "NORMAL"
 
-  # Sets the items that activates services. (Type: String Array, Default: ["minecraft:bedrock", "minecraft:wooden_axe"])
-  # Note: Each entry must be equal to the name-spaced key of an existing Material.
+  # Sets the items that activates service mode. (Type: String Array, Default: ["minecraft:bedrock", "minecraft:wooden_axe"])
+  # Note: Each entry must be equal to the name-spaced key of an existing and allowed Material.
+  # Note: Edible, throwable or non-item Materials are not allowed as service item.
   items:
     - "minecraft:bedrock"
     - "minecraft:wooden_axe"
