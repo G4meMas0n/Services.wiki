@@ -7,7 +7,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** The main command to manage Services.
-* **Permissions:** `services.use`
+* **Permissions:** `services.manage`
 * **Usage:** `/services (reload|version)`
 
 ***
@@ -17,7 +17,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Reloads this plugin and runs a condition check for all online players.
-* **Permissions:** `services.use`, `services.reload`
+* **Permissions:** `services.manage`, `services.manage.reload`
 * **Usage:** `/services reload`
 
 ***
@@ -27,5 +27,5 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Shows the version of this plugin.
-* **Permissions:** `services.use`, `services.version`
+* **Permissions:** `services.manage`, `services.manage.version`
 * **Usage:** `/services version`
