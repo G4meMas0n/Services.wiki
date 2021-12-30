@@ -10,4 +10,5 @@ Services is a Bukkit/Spigot plugin that provides moderators god mode while holdi
 * [Home](https://github.com/G4meMas0n/Services/wiki)
 * [Commands](https://github.com/G4meMas0n/Services/wiki/Commands)
 * [Configuration](https://github.com/G4meMas0n/Services/wiki/Configuration)
+* [Localization](https://github.com/G4meMas0n/Services/wiki/Localization)
 * [Permissions](https://github.com/G4meMas0n/Services/wiki/Permissions)
